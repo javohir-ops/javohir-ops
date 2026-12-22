@@ -26,7 +26,9 @@
 ---
 
 ### 📝 Labs & Investigation Writeups
-
+- 🧩 [MISP LAB-10M](https://github.com/javohir-ops/MISP-lab-10m): event analysis, `to_ids` review, MITRE ATT&CK mapping, STIX/Suricata exports.
+- 🕵️ [APT Dossier Lab](https://github.com/javohir-ops/APT-dossier-lab): threat actor dossier, brief and ATT&CK layer.
+- 
 - 🔬 **SOC / DFIR Labs:** Triage analysis, PCAP packet inspection, and alert investigation writeups.
 - 📂 **Active Directory Defense:** Hardening, monitoring, and telemetry log analysis in lab environments.
 
